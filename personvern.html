@@ -25,14 +25,15 @@
   <ul>
     <li>Treningsdataene dine blir på din iPhone og Apple Watch.</li>
     <li>Kobler du til Strava, sendes løpeturene dine til Strava-kontoen din. Det skjer bare hvis du selv slår det på.</li>
+    <li>Kobler du til Garmin, sendes de planlagte øktene dine til Garmin Connect-kontoen din. Nordpace leser ingenting fra Garmin.</li>
     <li>Nordpace lagrer ingen treningsdata på egne servere og har ingen brukerkontoer.</li>
     <li>Ingen reklame, ingen sporing, ingen analyseverktøy, ingen salg av data.</li>
   </ul>
 
   <h2>Data fra Apple Helse</h2>
-  <p>Med din tillatelse leser Nordpace løpeturer og tilhørende data fra Apple Helse: distanse, tid, puls, GPS-rute, skritt og løpsteknikk (kraft, steglengde, bakkekontakt, vertikal bevegelse). Dette brukes bare til å vise øktene dine, anslå nivået ditt og lage og justere treningsplanen.</p>
+  <p>Med din tillatelse leser Nordpace løpeturer og tilhørende data fra Apple Helse: distanse, tid, puls, GPS-rute, skritt og løpsteknikk (kraft, steglengde, bakkekontakt, vertikal bevegelse), og i tillegg hvilepuls, pulsvariasjon (HRV) og kondisjonstall (VO2-maks). Dette brukes bare til å vise øktene dine, regne ut innsikt som dagsform, belastning og personlige rekorder, anslå nivået ditt og lage og justere treningsplanen. Beregningene skjer på telefonen.</p>
   <p>Når du løper med Nordpace på Apple Watch eller iPhone, lagrer appen økta i Apple Helse, med GPS-rute, slik at den blir en del av helsedataene dine og kan brukes av andre apper du selv har gitt tilgang.</p>
-  <p>Data fra Apple Helse brukes aldri til reklame eller markedsføring, og deles ikke med noen uten at du selv ber om det (se Strava under).</p>
+  <p>Data fra Apple Helse brukes aldri til reklame eller markedsføring, og deles ikke med noen uten at du selv ber om det (se Strava og Garmin under).</p>
 
   <h2>Posisjon</h2>
   <p>Under en økt bruker Nordpace GPS på klokka eller telefonen til å måle distanse og tempo og lagre ruten. Posisjonen brukes bare mens økta pågår, og lagres bare i Apple Helse sammen med økta.</p>
@@ -46,6 +47,16 @@
     <li>Det Strava gjør med dataene, styres av <a href="https://www.strava.com/legal/privacy">Stravas personvernerklæring</a>.</li>
     <li>Du kan koble fra når som helst under Profil &gt; Strava. Da slettes nøkkelen fra telefonen, og tilgangen trekkes tilbake hos Strava. Turer som allerede er lastet opp, ligger på Strava til du sletter dem der.</li>
   </ul>
+  <h2>Garmin (valgfritt)</h2>
+  <p>Bruker du Garmin-klokke, kan du koble Nordpace til Garmin Connect-kontoen din under Profil &gt; Garmin. Da skjer dette:</p>
+  <ul>
+    <li>De neste 7 dagenes planlagte økter sendes til Garmin Connect-kalenderen din: navn, dato, trinn, varighet og tempo- eller pulsmål. De synkes til Garmin-klokka di.</li>
+    <li>Nordpace leser ingen aktiviteter eller helsedata fra Garmin. Turer du løper med Garmin-klokka, kommer bare til Nordpace hvis du selv lar Garmin Connect dele dem med Apple Helse.</li>
+    <li>Innloggingen skjer hos Garmin. Nordpace får en tilgangsnøkkel som lagres kryptert i nøkkelringen på telefonen. Nøkkelen hentes og fornyes via den samme tjenesten i AWS som for Strava, som ikke lagrer noe.</li>
+    <li>Det Garmin gjør med dataene, styres av <a href="https://www.garmin.com/privacy/connect/">Garmins personvernerklæring</a>.</li>
+    <li>Du kan koble fra når som helst under Profil &gt; Garmin. Da slettes øktene Nordpace har lagt i Garmin Connect, koblingen avsluttes hos Garmin, og nøkkelen slettes fra telefonen.</li>
+  </ul>
+
   <p>Du kan når som helst trekke tilbake tilgangen i Helse-appen: Deling &gt; Apper &gt; Nordpace.</p>
 
   <h2>Treningsplanen</h2>
